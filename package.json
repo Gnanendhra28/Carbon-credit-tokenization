@@ -1,0 +1,20 @@
+{
+  "name": "carbon-credit-tokenization",
+  "version": "1.0.0",
+  "description": "Carbon credit tokenization demo",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "node": "npx hardhat node",
+    "deploy:localhost": "npx hardhat run scripts/deploy.cjs --network localhost",
+    "start-frontend": "http-server frontend -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "ethers": "^5.8.0",
+    "hardhat": "^2.27.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "http-server": "^14.1.1"
+  }
+}
